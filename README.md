@@ -119,11 +119,13 @@ Specific python tools are developed for the (massively parallel) analysis of GIG
 ## Publications using GIGATL data
 
 
+- Tedesco, P., J. Gula: The instability-, tidal-, and wind-driven energy routes in the subtropical North Atlantic Ocean, submitted.
 
+- Schifano, N., C. Vic, R. Schubert & J. Gula:  Diapycnal upwelling and downslope flow in the deep ocean from buoyancy budgets and tracer release experiments, submitted.
+ 
 - Galea, A., P. Rivière, J. Collin & X. Carton : Oceanic front reconstruction in a turbulent environment: application to the Northeastern Atlantic Ocean, submitted.
 
 - Capo, E., E., J.C. McWilliams, J. Gula, & K. Sheen : Three-Dimensional Submesoscale Structure of the Brazil–Malvinas Current System, submitted.
-
 
 - Galea, A., P. Rivière, G. Lapeyre, J. Gula, J. Collin & X. Carton, **2026**: Lagrangian reconstruction of SST at submesoscale, Geophysical Research Letters, in press.
 
