@@ -122,11 +122,12 @@ Specific python tools are developed for the (massively parallel) analysis of GIG
 
 - Galea, A., P. Rivière, J. Collin & X. Carton : Oceanic front reconstruction in a turbulent environment: application to the Northeastern Atlantic Ocean, submitted.
 
-- Galea, A., P. Rivière, G. Lapeyre, J. Gula, J. Collin & X. Carton : Lagrangian reconstruction of SST at submesoscale, submitted.
-
 - Capo, E., E., J.C. McWilliams, J. Gula, & K. Sheen : Three-Dimensional Submesoscale Structure of the Brazil–Malvinas Current System, submitted.
 
-- Mokuenko, V., J. Gula & X. Carton: Cyclone Anticyclone Asymmetry of Submesoscale Coherent Vortices Near the Mid-Atlantic Ridge, submitted.
+
+- Galea, A., P. Rivière, G. Lapeyre, J. Gula, J. Collin & X. Carton, **2026**: Lagrangian reconstruction of SST at submesoscale, Geophysical Research Letters, in press.
+
+- Mokuenko, V., J. Gula & X. Carton, **2026**: Cyclone Anticyclone Asymmetry of Submesoscale Coherent Vortices Near the Mid-Atlantic Ridge, J. Geophys. Res. Oceans, 131, e2026JC024693. https://doi.org/10.1029/2026JC024693
 
 - Huang, Y., A. Bracco, K. Polzin & J. Gula, **2026**: Diapycnal Mixing in Submesoscale Permitting Simulations of the Deep Brazil Basin, Ocean Sci., 22, 3415–3433, https://doi.org/10.5194/os-22-3415-2026.
 
